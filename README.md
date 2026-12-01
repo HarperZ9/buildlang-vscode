@@ -1,7 +1,14 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarperZ9/buildlang-vscode/main/docs/art/hero-dark.svg">
-  <img src="https://raw.githubusercontent.com/HarperZ9/buildlang-vscode/main/docs/art/hero-light.svg" alt="buildlang-vscode: Syntax highlighting for BuildLang .bld files in VS Code. A fine lattice of lines bulges outward around a bright core, as if seen through a lens, inside a ring." width="100%">
-</picture>
+<p align="center">
+  <a href="https://harperz9.github.io/">
+    <img src="docs/media/banner-buildlang-vscode.svg" alt="buildlang-vscode: VS Code syntax highlighting and editor integration for BuildLang .bld." width="100%">
+  </a>
+</p>
+
+<p align="center">
+  Part of the <a href="https://harperz9.github.io/">HarperZ9 five-flagship ecosystem</a> |
+  Flagship: <a href="https://github.com/HarperZ9/buildlang">BuildLang</a> |
+  <a href="docs/media/ecosystem-plate.svg">Ecosystem architecture plate</a>
+</p>
 
 # buildlang-vscode
 
