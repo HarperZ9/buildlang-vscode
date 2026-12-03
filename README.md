@@ -88,4 +88,4 @@ MIT. Copyright (c) 2026 Zain Dana Harper.
 
 ---
 
-Built by **[Zain Dana Harper](https://harperz9.github.io)** in Seattle: evidence-first tools that leave a re-checkable artifact behind. The full workbench is at [Project Telos](https://harperz9.github.io).
+Built by **[Zain Dana Harper](https://harperz9.github.io)** in Seattle: evidence-first tools that leave a re-checkable artifact behind. The full workbench is at [Sovereign Epistemics Stack](https://harperz9.github.io).
